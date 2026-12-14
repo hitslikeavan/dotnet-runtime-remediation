@@ -1,0 +1,116 @@
+<svg width="470pt" height="483pt"
+ viewBox="0.00 0.00 470.00 483.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(12.96 470.08)">
+<title>Project workflow</title>
+<polygon fill="#f7fafc" stroke="none" points="-12.96,12.96 -12.96,-470.08 457.12,-470.08 457.12,12.96 -12.96,12.96"/>
+
+<g id="node1" class="node">
+<title>A</title>
+<path fill="#ffffff" stroke="#a8c2d4" stroke-width="1.3" d="M152.85,-457.12C152.85,-457.12 25.23,-457.12 25.23,-457.12 19.23,-457.12 13.23,-451.12 13.23,-445.12 13.23,-445.12 13.23,-433.12 13.23,-433.12 13.23,-427.12 19.23,-421.12 25.23,-421.12 25.23,-421.12 152.85,-421.12 152.85,-421.12 158.85,-421.12 164.85,-427.12 164.85,-433.12 164.85,-433.12 164.85,-445.12 164.85,-445.12 164.85,-451.12 158.85,-457.12 152.85,-457.12"/>
+<text xml:space="preserve" text-anchor="middle" x="89.04" y="-434.92" font-family="Arial" font-size="14.00" fill="#17394c">Shared frameworks</text>
+</g>
+
+<g id="node2" class="node">
+<title>B</title>
+<path fill="#ffffff" stroke="#a8c2d4" stroke-width="1.3" d="M166.09,-398.12C166.09,-398.12 12,-398.12 12,-398.12 6,-398.12 0,-392.12 0,-386.12 0,-386.12 0,-360.68 0,-360.68 0,-354.68 6,-348.68 12,-348.68 12,-348.68 166.09,-348.68 166.09,-348.68 172.09,-348.68 178.09,-354.68 178.09,-360.68 178.09,-360.68 178.09,-386.12 178.09,-386.12 178.09,-392.12 172.09,-398.12 166.09,-398.12"/>
+<text xml:space="preserve" text-anchor="middle" x="89.04" y="-377.6" font-family="Arial" font-size="14.00" fill="#17394c">Family, release line and</text>
+<text xml:space="preserve" text-anchor="middle" x="89.04" y="-360.8" font-family="Arial" font-size="14.00" fill="#17394c">architecture</text>
+</g>
+
+<g id="edge1" class="edge">
+<title>A&#45;&gt;B</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M89.04,-420.71C89.04,-416.58 89.04,-412.03 89.04,-407.46"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="91.42,-407.64 89.04,-400.84 86.66,-407.64 91.42,-407.64"/>
+</g>
+
+<g id="node3" class="node">
+<title>C</title>
+<path fill="#174761" stroke="#174761" stroke-width="1.3" d="M144.3,-325.68C144.3,-325.68 33.79,-325.68 33.79,-325.68 27.79,-325.68 21.79,-319.68 21.79,-313.68 21.79,-313.68 21.79,-301.68 21.79,-301.68 21.79,-295.68 27.79,-289.68 33.79,-289.68 33.79,-289.68 144.3,-289.68 144.3,-289.68 150.3,-289.68 156.3,-295.68 156.3,-301.68 156.3,-301.68 156.3,-313.68 156.3,-313.68 156.3,-319.68 150.3,-325.68 144.3,-325.68"/>
+<text xml:space="preserve" text-anchor="middle" x="89.04" y="-303.48" font-family="Arial" font-size="14.00" fill="white">Matching policy?</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>B&#45;&gt;C</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M89.04,-348.31C89.04,-343.96 89.04,-339.4 89.04,-334.99"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="91.42,-335.17 89.04,-328.37 86.66,-335.17 91.42,-335.17"/>
+</g>
+
+<g id="node4" class="node">
+<title>D</title>
+<path fill="#d8f2ee" stroke="#a8c2d4" stroke-width="1.3" d="M117.85,-253.28C117.85,-253.28 18.24,-253.28 18.24,-253.28 12.24,-253.28 6.24,-247.28 6.24,-241.28 6.24,-241.28 6.24,-229.28 6.24,-229.28 6.24,-223.28 12.24,-217.28 18.24,-217.28 18.24,-217.28 117.85,-217.28 117.85,-217.28 123.85,-217.28 129.85,-223.28 129.85,-229.28 129.85,-229.28 129.85,-241.28 129.85,-241.28 129.85,-247.28 123.85,-253.28 117.85,-253.28"/>
+<text xml:space="preserve" text-anchor="middle" x="68.04" y="-231.08" font-family="Arial" font-size="14.00" fill="#17394c">Hold for review</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>C&#45;&gt;D</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M83.85,-289.28C81.39,-281.01 78.39,-270.96 75.67,-261.85"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="78.01,-261.35 73.78,-255.51 73.44,-262.71 78.01,-261.35"/>
+<text xml:space="preserve" text-anchor="middle" x="88.09" y="-267.88" font-family="Arial" font-size="12.00" fill="#245778">No</text>
+</g>
+
+<g id="node5" class="node">
+<title>E</title>
+<path fill="#174761" stroke="#174761" stroke-width="1.3" d="M290.47,-253.28C290.47,-253.28 163.61,-253.28 163.61,-253.28 157.61,-253.28 151.61,-247.28 151.61,-241.28 151.61,-241.28 151.61,-229.28 151.61,-229.28 151.61,-223.28 157.61,-217.28 163.61,-217.28 163.61,-217.28 290.47,-217.28 290.47,-217.28 296.47,-217.28 302.47,-223.28 302.47,-229.28 302.47,-229.28 302.47,-241.28 302.47,-241.28 302.47,-247.28 296.47,-253.28 290.47,-253.28"/>
+<text xml:space="preserve" text-anchor="middle" x="227.04" y="-231.08" font-family="Arial" font-size="14.00" fill="white">Migration required?</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>C&#45;&gt;E</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M123.51,-289.1C142.03,-279.65 165.03,-267.91 184.64,-257.91"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="185.67,-260.06 190.65,-254.85 183.51,-255.82 185.67,-260.06"/>
+<text xml:space="preserve" text-anchor="middle" x="180.74" y="-267.88" font-family="Arial" font-size="12.00" fill="#245778">Yes</text>
+</g>
+
+<g id="node6" class="node">
+<title>F</title>
+<path fill="#d8f2ee" stroke="#a8c2d4" stroke-width="1.3" d="M236.97,-180.88C236.97,-180.88 103.12,-180.88 103.12,-180.88 97.12,-180.88 91.12,-174.88 91.12,-168.88 91.12,-168.88 91.12,-156.88 91.12,-156.88 91.12,-150.88 97.12,-144.88 103.12,-144.88 103.12,-144.88 236.97,-144.88 236.97,-144.88 242.97,-144.88 248.97,-150.88 248.97,-156.88 248.97,-156.88 248.97,-168.88 248.97,-168.88 248.97,-174.88 242.97,-180.88 236.97,-180.88"/>
+<text xml:space="preserve" text-anchor="middle" x="170.04" y="-158.68" font-family="Arial" font-size="14.00" fill="#17394c">Workload owner test</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>E&#45;&gt;F</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M212.95,-216.88C205.84,-208.1 197.11,-197.31 189.38,-187.77"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="191.43,-186.52 185.31,-182.73 187.73,-189.51 191.43,-186.52"/>
+<text xml:space="preserve" text-anchor="middle" x="213.99" y="-195.48" font-family="Arial" font-size="12.00" fill="#245778">Yes</text>
+</g>
+
+<g id="node7" class="node">
+<title>G</title>
+<path fill="#ffffff" stroke="#a8c2d4" stroke-width="1.3" d="M417.36,-180.88C417.36,-180.88 282.72,-180.88 282.72,-180.88 276.72,-180.88 270.72,-174.88 270.72,-168.88 270.72,-168.88 270.72,-156.88 270.72,-156.88 270.72,-150.88 276.72,-144.88 282.72,-144.88 282.72,-144.88 417.36,-144.88 417.36,-144.88 423.36,-144.88 429.36,-150.88 429.36,-156.88 429.36,-156.88 429.36,-168.88 429.36,-168.88 429.36,-174.88 423.36,-180.88 417.36,-180.88"/>
+<text xml:space="preserve" text-anchor="middle" x="350.04" y="-158.68" font-family="Arial" font-size="14.00" fill="#17394c">Compare patch level</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>E&#45;&gt;G</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M257.76,-216.7C274.05,-207.37 294.23,-195.83 311.55,-185.91"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="312.73,-187.98 317.45,-182.54 310.37,-183.85 312.73,-187.98"/>
+<text xml:space="preserve" text-anchor="middle" x="307.23" y="-195.48" font-family="Arial" font-size="12.00" fill="#245778">No</text>
+</g>
+
+<g id="node8" class="node">
+<title>H</title>
+<path fill="#ffffff" stroke="#a8c2d4" stroke-width="1.3" d="M432.16,-121.88C432.16,-121.88 267.92,-121.88 267.92,-121.88 261.92,-121.88 255.92,-115.88 255.92,-109.88 255.92,-109.88 255.92,-84.44 255.92,-84.44 255.92,-78.44 261.92,-72.44 267.92,-72.44 267.92,-72.44 432.16,-72.44 432.16,-72.44 438.16,-72.44 444.16,-78.44 444.16,-84.44 444.16,-84.44 444.16,-109.88 444.16,-109.88 444.16,-115.88 438.16,-121.88 432.16,-121.88"/>
+<text xml:space="preserve" text-anchor="middle" x="350.04" y="-101.36" font-family="Arial" font-size="14.00" fill="#17394c">Check package hash and</text>
+<text xml:space="preserve" text-anchor="middle" x="350.04" y="-84.56" font-family="Arial" font-size="14.00" fill="#17394c">signature</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>G&#45;&gt;H</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M350.04,-144.47C350.04,-140.34 350.04,-135.79 350.04,-131.22"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="352.42,-131.4 350.04,-124.6 347.66,-131.4 352.42,-131.4"/>
+</g>
+
+<g id="node9" class="node">
+<title>I</title>
+<path fill="#d8f2ee" stroke="#a8c2d4" stroke-width="1.3" d="M427.87,-49.44C427.87,-49.44 272.21,-49.44 272.21,-49.44 266.21,-49.44 260.21,-43.44 260.21,-37.44 260.21,-37.44 260.21,-12 260.21,-12 260.21,-6 266.21,0 272.21,0 272.21,0 427.87,0 427.87,0 433.87,0 439.87,-6 439.87,-12 439.87,-12 439.87,-37.44 439.87,-37.44 439.87,-43.44 433.87,-49.44 427.87,-49.44"/>
+<text xml:space="preserve" text-anchor="middle" x="350.04" y="-28.92" font-family="Arial" font-size="14.00" fill="#17394c">Pilot and rescan original</text>
+<text xml:space="preserve" text-anchor="middle" x="350.04" y="-12.12" font-family="Arial" font-size="14.00" fill="#17394c">path</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>H&#45;&gt;I</title>
+<path fill="none" stroke="#5a788c" stroke-width="1.4" d="M350.04,-71.92C350.04,-67.55 350.04,-62.94 350.04,-58.38"/>
+<polygon fill="#5a788c" stroke="#5a788c" stroke-width="1.4" points="352.42,-58.69 350.04,-51.89 347.66,-58.69 352.42,-58.69"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+Family,Version,Architecture
+Microsoft.NETCore.App,8.0.27,x64
+Microsoft.AspNetCore.App,8.0.33,x64
+Microsoft.WindowsDesktop.App,6.0.36,x64
+Microsoft.NETCore.App,8.0.27,x86
+Microsoft.NETCore.App,8.0.34,x64
+Microsoft.WindowsDesktop.App,9.0.0-preview,x64

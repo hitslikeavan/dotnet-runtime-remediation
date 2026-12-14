@@ -1,0 +1,38 @@
+[
+  {
+    "Family": "Microsoft.NETCore.App",
+    "Version": "8.0.27",
+    "Arch": "x64",
+    "Decision": "Below floor"
+  },
+  {
+    "Family": "Microsoft.AspNetCore.App",
+    "Version": "8.0.33",
+    "Arch": "x64",
+    "Decision": "Meets floor"
+  },
+  {
+    "Family": "Microsoft.WindowsDesktop.App",
+    "Version": "6.0.36",
+    "Arch": "x64",
+    "Decision": "Dependency review"
+  },
+  {
+    "Family": "Microsoft.NETCore.App",
+    "Version": "8.0.27",
+    "Arch": "x86",
+    "Decision": "No policy"
+  },
+  {
+    "Family": "Microsoft.NETCore.App",
+    "Version": "8.0.34",
+    "Arch": "x64",
+    "Decision": "Meets floor"
+  },
+  {
+    "Family": "Microsoft.WindowsDesktop.App",
+    "Version": "9.0.0-preview",
+    "Arch": "x64",
+    "Decision": "Review version"
+  }
+]

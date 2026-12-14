@@ -1,0 +1,4 @@
+Family,Channel,Architecture,Floor,Mode
+Microsoft.NETCore.App,8.0,x64,8.0.33,Patch
+Microsoft.AspNetCore.App,8.0,x64,8.0.33,Patch
+Microsoft.WindowsDesktop.App,6.0,x64,,Migration
